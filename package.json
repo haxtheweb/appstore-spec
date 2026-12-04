@@ -1,6 +1,6 @@
 {
   "name": "@haxtheweb/appstore-spec",
-  "version": "26.11.0",
+  "version": "26.12.0",
   "description": "JSON Schema and validator for the HAX appstore payload (apps, stax, autoloader)",
   "keywords": [
     "hax",
