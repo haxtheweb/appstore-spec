@@ -1,4 +1,10 @@
 # appstore-spec
+
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![validate](https://github.com/haxtheweb/appstore-spec/actions/workflows/validate.yml/badge.svg?branch=master)](https://github.com/haxtheweb/appstore-spec/actions/workflows/validate.yml?query=branch%3Amaster)
+[![Published on npm](https://img.shields.io/npm/v/@haxtheweb/appstore-spec?style=flat)](https://www.npmjs.com/package/@haxtheweb/appstore-spec)
+[![License](https://img.shields.io/github/license/haxtheweb/appstore-spec)](https://github.com/haxtheweb/appstore-spec/blob/master/LICENSE)
+
 📖 **[Browse the rendered docs](https://haxtheweb.github.io/appstore-spec/)**
 
 Documentation for the HAX appstore specification, the schema that defines external media providers, upload targets, reusable stax templates, and autoloaded elements for the HAX editor.
